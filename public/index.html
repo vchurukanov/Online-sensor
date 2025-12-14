@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Sensor</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="sensor">
+    <h2>Online Sensor</h2>
+
+    <div class="row">
+        <label>Connection:</label>
+        <span id="status">disconnected</span>
+    </div>
+
+    <div id="temp">-- °C</div>
+
+    <div class="row">
+        <label for="limit">Warning threshold (°C):</label>
+        <input id="limit" type="number" value="30" />
+    </div>
+
+    <div id="warning" aria-live="polite"></div>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>

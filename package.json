@@ -1,0 +1,14 @@
+{
+  "name": "online-sensor",
+  "version": "1.0.0",
+  "description": "Simple online temperature sensor (WebSocket)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true,
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}
